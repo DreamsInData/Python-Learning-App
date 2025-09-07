@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.PythonLearning" parent="Theme.Material3.DayNight">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    
+    <!-- Code Editor Theme -->
+    <style name="Theme.CodeEditor">
+        <item name="android:background">@color/code_background</item>
+        <item name="android:textColor">@color/code_text</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+    
+    <!-- Difficulty Chip Styles -->
+    <style name="DifficultyChip.Beginner">
+        <item name="android:background">@color/difficulty_beginner</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+    
+    <style name="DifficultyChip.Intermediate">
+        <item name="android:background">@color/difficulty_intermediate</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+    
+    <style name="DifficultyChip.Advanced">
+        <item name="android:background">@color/difficulty_advanced</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+</resources>

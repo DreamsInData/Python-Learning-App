@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_variant">#1565C0</color>
+    <color name="on_primary">#FFFFFF</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#6DB33F</color>
+    <color name="secondary_variant">#018786</color>
+    <color name="on_secondary">#000000</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="on_background">#000000</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#000000</color>
+    
+    <!-- Error Colors -->
+    <color name="error">#B00020</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Difficulty Colors -->
+    <color name="difficulty_beginner">#4CAF50</color>
+    <color name="difficulty_intermediate">#FF9800</color>
+    <color name="difficulty_advanced">#F44336</color>
+    <color name="difficulty_easy">#4CAF50</color>
+    <color name="difficulty_medium">#FF9800</color>
+    <color name="difficulty_hard">#F44336</color>
+    
+    <!-- Status Colors -->
+    <color name="status_completed">#4CAF50</color>
+    <color name="status_in_progress">#2196F3</color>
+    <color name="status_not_started">#9E9E9E</color>
+    
+    <!-- Code Editor Colors -->
+    <color name="code_background">#263238</color>
+    <color name="code_text">#ECEFF1</color>
+    <color name="code_keyword">#C792EA</color>
+    <color name="code_string">#C3E88D</color>
+    <color name="code_comment">#546E7A</color>
+    
+    <!-- Achievement Colors -->
+    <color name="achievement_common">#9E9E9E</color>
+    <color name="achievement_rare">#2196F3</color>
+    <color name="achievement_epic">#9C27B0</color>
+    <color name="achievement_legendary">#FF9800</color>
+    
+    <!-- Python Brand Colors -->
+    <color name="python_blue">#3776AB</color>
+    <color name="python_yellow">#FFD343</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#667eea</color>
+    <color name="gradient_end">#764ba2</color>
+    
+    <!-- Success/Progress Colors -->
+    <color name="progress_track">#E0E0E0</color>
+    <color name="progress_indicator">#4CAF50</color>
+    <color name="success_light">#E8F5E8</color>
+    <color name="warning_light">#FFF3E0</color>
+    <color name="error_light">#FFEBEE</color>
+    
+    <!-- Quiz/Interview Colors -->
+    <color name="quiz_correct">#4CAF50</color>
+    <color name="quiz_incorrect">#F44336</color>
+    <color name="quiz_unanswered">#9E9E9E</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_primary">#BB86FC</color>
+    <color name="dark_secondary">#03DAC6</color>
+    
+    <!-- Material 3 Colors -->
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#C8E6C9</color>
+    <color name="onPrimaryContainer">#1B5E20</color>
+    <color name="onSecondary">#000000</color>
+    <color name="secondaryContainer">#C8E6C9</color>
+    <color name="onSecondaryContainer">#1B5E20</color>
+    <color name="tertiary">#9C27B0</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#E1BEE7</color>
+    <color name="onTertiaryContainer">#4A148C</color>
+    <color name="errorContainer">#FFCDD2</color>
+    <color name="onErrorContainer">#B71C1C</color>
+    <color name="surfaceVariant">#F5F5F5</color>
+    <color name="onSurfaceVariant">#424242</color>
+    <color name="outline">#79747E</color>
+    <color name="outlineVariant">#CAC4D0</color>
+    
+    <!-- Bottom Navigation Colors -->
+    <color name="bottom_navigation_color">@color/primary</color>
+    
+    <!-- Difficulty Chip Colors -->
+    <color name="difficulty_chip_background">#F5F5F5</color>
+    <color name="difficulty_chip_text">#424242</color>
+    <color name="difficulty_easy_background">#E8F5E8</color>
+    <color name="difficulty_easy_text">#2E7D32</color>
+    <color name="difficulty_medium_background">#FFF3E0</color>
+    <color name="difficulty_medium_text">#EF6C00</color>
+    <color name="difficulty_hard_background">#FFEBEE</color>
+    <color name="difficulty_hard_text">#C62828</color>
+    
+    <!-- Success Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="success_container">#C8E6C9</color>
+    
+    <!-- Font fallback colors -->
+    <color name="roboto_medium">@color/onSurface</color>
+    <color name="roboto_regular">@color/onSurface</color>
+    <color name="roboto_bold">@color/onSurface</color>
+    <color name="jetbrains_mono">@color/onSurface</color>
+    
+    <!-- Missing Material 3 Colors -->
+    <color name="onSurface">#000000</color>
+    <color name="onBackground">#000000</color>
+    <color name="onError">#FFFFFF</color>
+    
+    <!-- Chip Background Colors -->
+    <color name="chip_background_beginner">#E8F5E8</color>
+    <color name="chip_text_beginner">#2E7D32</color>
+    <color name="chip_background_intermediate">#FFF3E0</color>
+    <color name="chip_text_intermediate">#EF6C00</color>
+    <color name="chip_background_advanced">#FFEBEE</color>
+    <color name="chip_text_advanced">#C62828</color>
+    
+    <color name="chip_background_duration">#E3F2FD</color>
+    <color name="chip_text_duration">#1565C0</color>
+    <color name="chip_background_type">#F3E5F5</color>
+    <color name="chip_text_type">#7B1FA2</color>
+    
+    <!-- Console Colors -->
+    <color name="console_background">#1E1E1E</color>
+    <color name="console_text">#E0E0E0</color>
+    <color name="console_success">#4CAF50</color>
+    <color name="console_error">#F44336</color>
+    <color name="console_warning">#FF9800</color>
+    <color name="console_input">#2196F3</color>
+    
+    <!-- Surface Enhancement Colors -->
+    <color name="surface_highlight">#F5F5F5</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="surface_container">#F8F9FA</color>
+    <color name="surface_container_high">#F1F3F4</color>
+    <color name="surface_container_highest">#E8EAED</color>
+    
+    <!-- Interactive States -->
+    <color name="ripple_light">#1F000000</color>
+    <color name="ripple_dark">#1FFFFFFF</color>
+    <color name="pressed_overlay">#0D000000</color>
+    <color name="hover_overlay">#08000000</color>
+    
+    <!-- Code Syntax Highlighting -->
+    <color name="syntax_keyword">#C792EA</color>
+    <color name="syntax_string">#C3E88D</color>
+    <color name="syntax_number">#F78C6C</color>
+    <color name="syntax_comment">#546E7A</color>
+    <color name="syntax_function">#82AAFF</color>
+    <color name="syntax_variable">#FFCB6B</color>
+    
+    <!-- Progress and Status Colors -->
+    <color name="progress_low">#FF5722</color>
+    <color name="progress_medium">#FF9800</color>
+    <color name="progress_high">#4CAF50</color>
+    <color name="progress_complete">#2E7D32</color>
+    
+    <!-- Learning Path Colors -->
+    <color name="path_basics">#4CAF50</color>
+    <color name="path_intermediate">#2196F3</color>
+    <color name="path_advanced">#9C27B0</color>
+    <color name="path_expert">#FF5722</color>
+    
+    <!-- Additional Missing Colors -->
+    <color name="success_text">#1B5E20</color>
+    <color name="timer_normal">#1565C0</color>
+    <color name="success_green">#2E7D32</color>
+</resources>

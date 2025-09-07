@@ -1,0 +1,274 @@
+[
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_selector_card_elevated.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\selector_card_elevated.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_chapter.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_chapter.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_quiz_small.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_quiz_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_bookmark_filled.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_bookmark_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_fragment_quiz.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_timer.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_timer.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_success.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/drawable_ic_algorithm.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/drawable/ic_algorithm.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_success_message.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_success_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_arrow_forward.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_arrow_forward.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_selector_button_primary.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\selector_button_primary.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/layout_fragment_interview_questions.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_interview_questions.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/layout_fragment_interview_categories.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_interview_categories.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_keyboard_arrow_up.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_keyboard_arrow_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_difficulty_chip.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_difficulty_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_fragment_chapter_detail.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_chapter_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_difficulty.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_difficulty.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_gradient_overlay.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\gradient_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_code.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_code.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_gradient_python.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_gradient_python.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/drawable_ic_basics.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/drawable/ic_basics.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_circle_primary.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_circle_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_gradient_primary.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_gradient_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_item_question.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_question.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_item_quiz.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_bookmark_outline.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_bookmark_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_lesson.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_lesson.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_time.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_time.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_quiz.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_play_arrow.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_play_arrow.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_practice.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_practice.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/drawable_ic_data_structure.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/drawable/ic_data_structure.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_progress_gradient.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\progress_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_item_chapter.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_chapter.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_fragment_interview_prep.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_interview_prep.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/layout_fragment_practice.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_practice.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_fragment_code_practice.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_code_practice.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/layout_item_challenge.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/item_challenge.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_item_lesson.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_lesson.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_lesson_type.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_lesson_type.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\anim_scale_in.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\anim\\scale_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_refresh.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_refresh.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_bg_python_learning.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\bg_python_learning.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_ic_error.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\ic_error.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\layout_fragment_lesson.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_lesson.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-merged_res-59:/layout_fragment_interview_bookmarks.xml.flat",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_interview_bookmarks.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\drawable_code_editor_background.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\drawable\\code_editor_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-merged_res-59:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    }
+]

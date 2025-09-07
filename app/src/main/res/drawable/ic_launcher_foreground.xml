@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- Python Snake Icon -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,20C42,20 32,30 32,42v6h12v3H32c-6.6,0 -12,5.4 -12,12v12c0,6.6 5.4,12 12,12h8v-10c0-6.6 5.4-12 12-12h12c6.6,0 12-5.4 12,-12V42c0,-12.1 -9.9,-22 -22,-22zm-6,8c2.2,0 4,1.8 4,4s-1.8,4 -4,4 -4,-1.8 -4,-4 1.8,-4 4,-4z"/>
+        <!-- Learning Book -->
+        <path
+            android:fillColor="@color/python_yellow"
+            android:pathData="M68,51v18c0,6.6 -5.4,12 -12,12H44c-6.6,0 -12,5.4 -12,12v10h8c6.6,0 12,-5.4 12,-12V75h12v-3H52v-6c0,-12.1 9.9,-22 22,-22h-6zm6,8c-2.2,0 -4,-1.8 -4,-4s1.8,-4 4,-4 4,1.8 4,4 -1.8,4 -4,4z"/>
+        <!-- Code Brackets -->
+        <path
+            android:fillColor="@color/python_yellow"
+            android:fillAlpha="0.8"
+            android:pathData="M25,45l5,5 -5,5v3l8,-8 -8,-8v3zM75,45v-3l-8,8 8,8v-3l-5,-5 5,-5z"/>
+    </group>
+</vector>

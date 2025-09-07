@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\fragment_interview_prep.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_interview_prep.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-mergeReleaseResources-58:/layout/fragment_interview_questions.xml",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_interview_questions.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\item_quiz.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\item_category.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\item_chapter.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_chapter.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-mergeReleaseResources-58:/layout/fragment_interview_bookmarks.xml",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_interview_bookmarks.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\item_lesson.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_lesson.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\fragment_lesson.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_lesson.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\item_question.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\item_question.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-mergeReleaseResources-58:/layout/item_challenge.xml",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/item_challenge.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\fragment_quiz.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_quiz.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-mergeReleaseResources-58:/layout/fragment_interview_categories.xml",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_interview_categories.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\fragment_chapter_detail.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_chapter_detail.xml"
+    },
+    {
+        "merged": "com.ashutosh.learnpython.app-mergeReleaseResources-58:/layout/fragment_practice.xml",
+        "source": "com.ashutosh.learnpython.app-main-60:/layout/fragment_practice.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\fragment_code_practice.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_code_practice.xml"
+    },
+    {
+        "merged": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-mergeReleaseResources-58:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\ak656\\.gradle\\daemon\\8.2\\com.ashutosh.learnpython.app-main-60:\\layout\\fragment_home.xml"
+    }
+]

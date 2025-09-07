@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.ashutosh.learnpython.presentation.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+        
+        <action
+            android:id="@+id/action_home_to_chapter_detail"
+            app:destination="@id/navigation_chapter_detail" />
+            
+        <action
+            android:id="@+id/action_home_to_practice"
+            app:destination="@id/navigation_practice" />
+            
+        <action
+            android:id="@+id/action_home_to_interview"
+            app:destination="@id/navigation_interview" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_chapter_detail"
+        android:name="com.ashutosh.learnpython.presentation.ui.chapter.ChapterDetailFragment"
+        android:label="@string/title_chapter_detail"
+        tools:layout="@layout/fragment_chapter_detail">
+        
+        <argument
+            android:name="chapterId"
+            app:argType="string" />
+            
+        <action
+            android:id="@+id/action_chapter_detail_to_lesson"
+            app:destination="@id/navigation_lesson" />
+            
+        <action
+            android:id="@+id/action_chapter_detail_to_quiz"
+            app:destination="@id/navigation_quiz" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_lesson"
+        android:name="com.ashutosh.learnpython.presentation.ui.lesson.LessonFragment"
+        android:label="@string/title_lesson"
+        tools:layout="@layout/fragment_lesson">
+        
+        <argument
+            android:name="lessonId"
+            app:argType="string" />
+            
+        <action
+            android:id="@+id/action_lesson_to_lesson"
+            app:destination="@id/navigation_lesson" />
+            
+        <action
+            android:id="@+id/action_lesson_to_practice"
+            app:destination="@id/navigation_practice" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_quiz"
+        android:name="com.ashutosh.learnpython.presentation.ui.quiz.QuizFragment"
+        android:label="@string/title_quiz"
+        tools:layout="@layout/fragment_quiz">
+        
+        <argument
+            android:name="quizId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_practice"
+        android:name="com.ashutosh.learnpython.presentation.ui.practice.CodePracticeFragment"
+        android:label="@string/title_practice"
+        tools:layout="@layout/fragment_code_practice">
+        
+        <argument
+            android:name="challengeId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_interview"
+        android:name="com.ashutosh.learnpython.presentation.ui.interview.InterviewPrepFragment"
+        android:label="@string/title_interview"
+        tools:layout="@layout/fragment_interview_prep">
+        
+        <argument
+            android:name="categoryId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.ashutosh.learnpython.presentation.ui.profile.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>
